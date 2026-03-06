@@ -1,0 +1,89 @@
+[
+  {
+    "id": "policy_1",
+    "domain": "Policy",
+    "question": "Does the organization maintain a formal AI governance policy?",
+    "description": "Policies define acceptable AI usage, oversight structures, and governance principles.",
+    "weight": 2
+  },
+  {
+    "id": "policy_2",
+    "domain": "Policy",
+    "question": "Are roles and responsibilities defined for AI governance oversight?",
+    "description": "Clear accountability exists for AI risk management and governance.",
+    "weight": 2
+  },
+  {
+    "id": "policy_3",
+    "domain": "Policy",
+    "question": "Is there an executive-level AI governance oversight body or committee?",
+    "description": "Oversight structures help ensure AI risks are managed across the organization.",
+    "weight": 1
+  },
+
+  {
+    "id": "risk_1",
+    "domain": "Risk Management",
+    "question": "Does the organization classify AI systems by risk level?",
+    "description": "Risk classification helps prioritize governance controls.",
+    "weight": 2
+  },
+  {
+    "id": "risk_2",
+    "domain": "Risk Management",
+    "question": "Are AI systems required to undergo a risk assessment before deployment?",
+    "description": "Formal risk assessments evaluate ethical, operational, and compliance risks.",
+    "weight": 2
+  },
+  {
+    "id": "risk_3",
+    "domain": "Risk Management",
+    "question": "Are bias, fairness, or ethical risks evaluated during AI system design?",
+    "description": "Responsible AI principles should be evaluated before deployment.",
+    "weight": 1
+  },
+
+  {
+    "id": "monitoring_1",
+    "domain": "Monitoring",
+    "question": "Are AI models monitored after deployment for performance degradation or drift?",
+    "description": "Continuous monitoring helps detect model drift and operational failures.",
+    "weight": 2
+  },
+  {
+    "id": "monitoring_2",
+    "domain": "Monitoring",
+    "question": "Are monitoring alerts or automated checks in place for AI system failures?",
+    "description": "Automated alerts help detect governance or operational issues early.",
+    "weight": 1
+  },
+  {
+    "id": "monitoring_3",
+    "domain": "Monitoring",
+    "question": "Does the organization maintain version control for AI models?",
+    "description": "Model versioning is essential for traceability and governance.",
+    "weight": 1
+  },
+
+  {
+    "id": "data_1",
+    "domain": "Data Governance",
+    "question": "Is training data classified according to sensitivity or risk level?",
+    "description": "Data classification ensures sensitive information is protected.",
+    "weight": 2
+  },
+  {
+    "id": "data_2",
+    "domain": "Data Governance",
+    "question": "Are data access controls implemented for sensitive training datasets?",
+    "description": "Access controls limit exposure of sensitive information.",
+    "weight": 2
+  },
+  {
+    "id": "data_3",
+    "domain": "Data Governance",
+    "question": "Is data lineage tracked for datasets used in AI models?",
+    "description": "Lineage tracking improves transparency and governance.",
+    "weight": 1
+  }
+]

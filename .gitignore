@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+
+# Mac files
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# Python builds
+build/
+dist/
+
+# Logs
+*.log
